@@ -1,23 +1,198 @@
 <!doctype html>
 <html lang="es">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="IV Taller Latinoamericano en Ingeniería de Software Cuántico (TLISC 2027), Asunción, Paraguay.">
-<title>TLISC 2027 | Ingeniería de Software Cuántico</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="TLISC 2027 — IV Taller Latinoamericano en Ingeniería de Software Cuántico / IV Workshop Latino-Americano de Engenharia de Software Quântico / 4th Latin American Workshop on Quantum Software Engineering.">
+<title>TLISC 2027 | Quantum Software Engineering</title>
 <style>
-:root{--ink:#20242c;--muted:#667085;--brand:#334155;--accent:#64748b;--bg:#fff;--card:#fff;--line:#e5e7eb}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}a{color:var(--brand)}nav{position:sticky;top:0;z-index:5;background:#fffE;border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}nav div{max-width:1100px;margin:auto;padding:.8rem 1.25rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}nav b{margin-right:auto;color:var(--ink)}nav a{text-decoration:none;color:var(--ink);font-size:.92rem}.hero{background:#fff;color:var(--ink);padding:3.8rem 1.25rem 3rem;border-bottom:1px solid var(--line)}.hero>div{max-width:1000px;margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;font-weight:700;color:var(--muted)}.hero h1{font-size:clamp(2.15rem,5vw,4rem);line-height:1.06;margin:.55rem 0 1rem;max-width:850px;letter-spacing:-.03em}.hero p{font-size:1.12rem;max-width:760px;color:var(--muted);margin-bottom:0}.badges{display:flex;gap:1.2rem;flex-wrap:wrap;margin-top:1.35rem;color:var(--ink);font-size:.95rem}.badge{background:transparent;border:0;padding:0;border-radius:0}.badge+.badge{border-left:1px solid var(--line);padding-left:1.2rem}main{max-width:1000px;margin:auto;padding:2.4rem 1.25rem}section{scroll-margin-top:5rem;margin:0 0 4rem}h2{font-size:2rem;margin-bottom:.8rem}h3{margin-bottom:.25rem}.lead{font-size:1.08rem;color:#38455a}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.25rem}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.25rem;box-shadow:none}.person{text-align:center}.person img{width:150px;height:150px;object-fit:cover;border-radius:50%;border:1px solid var(--line)}.person p{margin:.25rem 0;color:var(--muted)}.dates .card strong{display:block;color:var(--brand)}ul{padding-left:1.25rem}.topics{columns:2;column-gap:2rem}.topics li{break-inside:avoid;margin:.35rem 0}.callout{border-left:3px solid var(--accent);background:#f8fafc;padding:1rem 1.25rem;border-radius:0 12px 12px 0}.placeholder{display:inline-block;background:#fff0c7;color:#745400;padding:.05rem .4rem;border-radius:6px;font-weight:700}footer{background:#f8fafc;color:var(--muted);border-top:1px solid var(--line);padding:2.5rem 1.25rem;text-align:center}@media(max-width:650px){.topics{columns:1}.hero{padding-top:4rem}nav a{display:none}}
-</style></head>
+:root{--ink:#20242c;--muted:#667085;--brand:#334155;--accent:#64748b;--bg:#fff;--card:#fff;--line:#e5e7eb;--soft:#f8fafc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}a{color:var(--brand)}
+nav{position:sticky;top:0;z-index:5;background:#fffE;border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+nav>div{max-width:1100px;margin:auto;padding:.75rem 1.25rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}nav b{margin-right:auto;color:var(--ink)}nav a{text-decoration:none;color:var(--ink);font-size:.92rem}.nav-links{display:flex;gap:1rem;align-items:center}.nav-links[hidden]{display:none!important}.language-switch{display:flex;gap:.25rem;margin-left:.25rem;padding-left:.85rem;border-left:1px solid var(--line)}.language-switch button{appearance:none;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:.3rem .55rem;font:inherit;font-size:.78rem;cursor:pointer}.language-switch button:hover{border-color:#cbd5e1;color:var(--ink)}.language-switch button.active{background:var(--ink);border-color:var(--ink);color:#fff}
+.hero{background:#fff;color:var(--ink);padding:3.8rem 1.25rem 3rem;border-bottom:1px solid var(--line)}.hero>div{max-width:1000px;margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;font-weight:700;color:var(--muted)}.hero h1{font-size:clamp(2.15rem,5vw,4rem);line-height:1.06;margin:.55rem 0 1rem;max-width:900px;letter-spacing:-.03em}.hero p{font-size:1.12rem;max-width:780px;color:var(--muted);margin-bottom:0}.badges{display:flex;gap:1.2rem;flex-wrap:wrap;margin-top:1.35rem;color:var(--ink);font-size:.95rem}.badge{background:transparent;border:0;padding:0}.badge+.badge{border-left:1px solid var(--line);padding-left:1.2rem}
+main{max-width:1000px;margin:auto;padding:2.4rem 1.25rem}section{scroll-margin-top:5rem;margin:0 0 4rem}h2{font-size:2rem;margin-bottom:.8rem}h3{margin-bottom:.25rem}.lead{font-size:1.08rem;color:#38455a}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.25rem}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.25rem;box-shadow:none}.person{text-align:center}.person img{width:150px;height:150px;object-fit:cover;border-radius:50%;border:1px solid var(--line)}.person p{margin:.25rem 0;color:var(--muted)}.dates .card strong{display:block;color:var(--brand)}ul{padding-left:1.25rem}.topics{columns:2;column-gap:2rem}.topics li{break-inside:avoid;margin:.35rem 0}.callout{border-left:3px solid var(--accent);background:var(--soft);padding:1rem 1.25rem;border-radius:0 12px 12px 0}.placeholder{display:inline-block;background:#fff0c7;color:#745400;padding:.05rem .4rem;border-radius:6px;font-weight:700}.lang-content[hidden]{display:none!important}footer{background:var(--soft);color:var(--muted);border-top:1px solid var(--line);padding:2.5rem 1.25rem;text-align:center}
+@media(max-width:760px){.nav-links a{display:none}.language-switch{border-left:0;padding-left:0}.topics{columns:1}.hero{padding-top:3rem}nav>div{gap:.65rem}}
+</style>
+</head>
 <body>
-<nav><div><b>TLISC 2027</b><a href="#chairs">Chairs</a><a href="#programa">Programa</a><a href="#fechas">Fechas</a><a href="#topicos">Tópicos</a><a href="#envio">Envío</a></div></nav>
-<header class="hero"><div><div class="eyebrow">4° Taller Latinoamericano</div><h1>Ingeniería de Software Cuántico</h1><p>TLISC 2027 · En el marco de la 53ª Conferencia Latinoamericana de Informática (CLEI)</p><div class="badges"><span class="badge">Septiembre de 2027</span><span class="badge">Ciudad de la Asunción, Paraguay</span></div></div></header>
-<main>
-<section id="chairs"><h2>Chairs</h2><div class="grid"><article class="card person"><img src="assets/sebastian-guillo.jpg" alt="Sebastián Guillo"><h3>Sebastián Guillo</h3><p>Universidad Autónoma de Asunción</p><p>Asunción, Paraguay</p></article><article class="card person"><img src="assets/guido-bellomo.png" alt="Guido Bellomo"><h3>Guido Bellomo</h3><p>Instituto de Ciencias de la Computación (ICC)<br>CONICET – Universidad de Buenos Aires</p><p>Buenos Aires, Argentina</p></article><article class="card person"><img src="assets/marcos-chaim.jpg" alt="Marcos Lordello Chaim"><h3>Marcos Lordello Chaim</h3><p>Escola de Artes, Ciências e Humanidades (EACH)<br>Universidade de São Paulo (USP)</p><p>São Paulo, Brasil</p></article></div></section>
-<section id="programa"><h2>Programa TLISC 2027</h2><p class="lead">La computación cuántica ha pasado de ser un concepto teórico a convertirse en una tecnología con potencial práctico en ámbitos como las simulaciones moleculares, la ciberseguridad, las finanzas y la logística. También se ha utilizado para acelerar procesos de aprendizaje automático clásico y crear nuevos algoritmos de aprendizaje automático cuántico.</p><p>Los recientes avances en las capacidades del hardware han ido acompañados de un incremento en los recursos de software, tales como marcos de trabajo y bibliotecas. No obstante, las prácticas de ingeniería de software necesarias para desarrollar, probar y depurar programas cuánticos aún se encuentran en fase de desarrollo.</p><p>El Taller Latinoamericano en Ingeniería de Software Cuántico (TLISC), con sus tres ediciones anteriores, se ha convertido en el evento principal para la difusión de conocimiento y de nuevos resultados de la comunidad latinoamericana interesada en el desarrollo de software cuántico y en la investigación en ingeniería de software cuántico.</p><p>El IV Taller Latinoamericano en Ingeniería de Software Cuántico (TLISC 2027) se celebrará en el marco de la 53ª Conferencia Latinoamericana de Informática (CLEI). Este encuentro reúne a investigadores y profesionales para explorar los nuevos retos que la computación cuántica plantea al desarrollo de software, poniendo especial foco en los entornos híbridos donde las tecnologías clásicas y cuánticas deben convivir e integrarse.</p><p>TLISC 2027 tiene como objetivo explorar enfoques innovadores para la especificación, el diseño, la ejecución, las pruebas y la verificación de software cuántico, así como reunir a investigadores y profesionales para intercambiar lecciones prácticas sobre el desarrollo de herramientas y aplicaciones cuánticas de alto nivel, trazando de manera colaborativa la hoja de ruta de la investigación futura en esta disciplina.</p><p>Además, el taller busca mantener y estrechar las colaboraciones y el ecosistema de investigación en ingeniería de software cuántico en la comunidad iberoamericana.</p></section>
-<section id="fechas"><h2>Fechas importantes</h2><div class="grid dates"><div class="card"><strong>Envío de artículos</strong><span class="placeholder">Por definir</span></div><div class="card"><strong>Notificación de aceptación</strong><span class="placeholder">Por definir</span></div><div class="card"><strong>Versión final (camera-ready)</strong><span class="placeholder">Por definir</span></div><div class="card"><strong>Realización del taller</strong>Septiembre de 2027</div></div></section>
-<section id="topicos"><h2>Tópicos de interés</h2><p>Los temas de interés incluyen, pero no se limitan a:</p><ul class="topics"><li>Técnicas y prácticas de programación cuántica</li><li>Diseño de software cuántico</li><li>Algoritmos de computación cuántica</li><li>Metodologías de ingeniería de software cuántico</li><li>Servicios de software cuántico</li><li>Análisis y diseño de programas cuánticos</li><li>Pruebas y verificación de programas cuánticos</li><li>Aseguramiento de calidad del software cuántico</li><li>Evolución y mantenimiento de software cuántico</li><li>Modelado de software cuántico</li><li>Automatización de la producción de software cuántico</li><li>Ingeniería dirigida por modelos y técnicas generativas para software cuántico</li><li>Métricas para software cuántico</li><li>Marcos de trabajo y herramientas para desarrollar programas cuánticos</li><li>Software cuántico orientado a servicios</li><li>Experimentos con software cuántico</li><li>Ejecución de software cuántico</li><li>Aplicaciones industriales</li><li>Evaluaciones empíricas</li><li>Intersección entre la computación cuántica y la IA</li><li>Enseñanza de la ingeniería de software cuántico</li></ul></section>
-<section><h2>Tipos de trabajo</h2><div class="grid"><div class="card"><h3>Artículos completos <small>(full papers)</small></h3><p>Trabajos autocontenidos, con una longitud máxima de 10 páginas.</p></div><div class="card"><h3>Artículos en progreso <small>(short papers)</small></h3><p>Trabajos en desarrollo, con una extensión máxima de 4 páginas.</p></div></div></section>
-<section id="envio"><h2>Envío de trabajos</h2><p>Los trabajos deben ser escritos en inglés, español o portugués, y serán revisados por un comité de programa internacional compuesto por miembros de la academia e industria.</p><div class="callout">Los trabajos deberán ser enviados vía <strong>EasyChair</strong>, indicando el track “IV Taller Latinoamericano en Ingeniería de Software Cuántico (TLISC 2027)”. Enlace: <span class="placeholder">por definir</span>.</div></section>
-<section><h2>Proceso de revisión</h2><p>Todos los envíos serán evaluados bajo la modalidad <em>single-blind review</em> por miembros del Comité de Programa de TLISC 2027. Los revisores se regirán por el Código de conducta de revisores de CLEI. El TLISC 2027 cuenta con un comité de programa internacional de excelencia.</p></section>
-<section><h2>Publicación</h2><p>Los envíos aceptados como trabajos completos serán publicados por IEEE en las Actas de CLEI 2027 y aparecerán en la <a href="https://ieeexplore.ieee.org/">IEEE Xplore Digital Library</a>. Estas actas están indexadas en Scopus.</p><p>Los envíos aceptados como trabajos cortos o en curso serán publicados en la revista <a href="https://revistas.um.edu.uy/index.php/ingenieria/index">Memoria Investigaciones en Ingeniería</a>.</p></section>
+<nav><div>
+  <b>TLISC 2027</b>
+  <div class="nav-links" id="nav-es"><a href="#chairs">Chairs</a><a href="#descripcion">Descripción</a><a href="#programa">Programa</a><a href="#fechas">Fechas</a><a href="#topicos">Tópicos</a><a href="#envio">Envío</a><a href="#informacion">Información</a></div>
+  <div class="nav-links" id="nav-pt" hidden><a href="#chairs">Chairs</a><a href="#descripcion">Descrição</a><a href="#programa">Programa</a><a href="#fechas">Datas</a><a href="#topicos">Tópicos</a><a href="#envio">Submissão</a><a href="#informacion">Informações</a></div>
+  <div class="nav-links" id="nav-en" hidden><a href="#chairs">Chairs</a><a href="#descripcion">About</a><a href="#programa">Program</a><a href="#fechas">Dates</a><a href="#topicos">Topics</a><a href="#envio">Submission</a><a href="#informacion">Info</a></div>
+  <div class="language-switch" aria-label="Language selector">
+    <button type="button" data-set-lang="es" class="active" aria-pressed="true">ES</button>
+    <button type="button" data-set-lang="pt" aria-pressed="false">PT</button>
+    <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+  </div>
+</div></nav>
 
-</main><footer>TLISC 2027 · 4° Taller Latinoamericano en Ingeniería de Software Cuántico</footer></body></html>
+<header class="hero">
+  <div class="lang-content" data-lang="es">
+    <div class="eyebrow">4° Taller Latinoamericano</div><h1>Ingeniería de Software Cuántico</h1><p>TLISC 2027 · En el marco de la 53ª Conferencia Latinoamericana de Informática (CLEI)</p><div class="badges"><span class="badge">Septiembre de 2027</span><span class="badge">Ciudad de la Asunción, Paraguay</span></div>
+  </div>
+  <div class="lang-content" data-lang="pt" hidden>
+    <div class="eyebrow">4º Workshop Latino-Americano</div><h1>Engenharia de Software Quântico</h1><p>TLISC 2027 · Realizado no âmbito da 53ª Conferência Latino-Americana de Informática (CLEI)</p><div class="badges"><span class="badge">Setembro de 2027</span><span class="badge">Assunção, Paraguai</span></div>
+  </div>
+  <div class="lang-content" data-lang="en" hidden>
+    <div class="eyebrow">4th Latin American Workshop</div><h1>Quantum Software Engineering</h1><p>TLISC 2027 · Held in conjunction with the 53rd Latin American Conference on Informatics (CLEI)</p><div class="badges"><span class="badge">September 2027</span><span class="badge">Asunción, Paraguay</span></div>
+  </div>
+</header>
+
+<main>
+<section id="chairs">
+  <div class="lang-content" data-lang="es"><h2>Chairs</h2></div>
+  <div class="lang-content" data-lang="pt" hidden><h2>Chairs</h2></div>
+  <div class="lang-content" data-lang="en" hidden><h2>Chairs</h2></div>
+  <div class="grid">
+    <article class="card person"><img src="assets/sebastian-grillo.jpg" alt="Sebastián Grillo"><h3>Sebastián Grillo</h3><p>Universidad Autónoma de Asunción (UAA)<br>Universidad Nacional de Asunción (UNA)</p><p>Asunción, Paraguay</p></article>
+    <article class="card person"><img src="assets/guido-bellomo.png" alt="Guido Bellomo"><h3>Guido Bellomo</h3><p>Instituto de Ciencias de la Computación (ICC)<br>CONICET – Universidad de Buenos Aires</p><p>Buenos Aires, Argentina</p></article>
+    <article class="card person"><img src="assets/marcos-chaim.jpg" alt="Marcos Lordello Chaim"><h3>Marcos Lordello Chaim</h3><p>Escola de Artes, Ciências e Humanidades (EACH)<br>Universidade de São Paulo (USP)</p><p>São Paulo, Brasil</p></article>
+  </div>
+</section>
+
+<section id="descripcion">
+  <div class="lang-content" data-lang="es">
+    <h2>Descripción del taller</h2>
+    <p class="lead">La computación cuántica ha pasado de ser un concepto teórico a convertirse en una tecnología con potencial práctico en ámbitos como las simulaciones moleculares, la ciberseguridad, las finanzas y la logística. También se ha utilizado para acelerar procesos de aprendizaje automático clásico y crear nuevos algoritmos de aprendizaje automático cuántico.</p>
+    <p>Los recientes avances en las capacidades del hardware han ido acompañados de un incremento en los recursos de software, tales como marcos de trabajo y bibliotecas. No obstante, las prácticas de ingeniería de software necesarias para desarrollar, probar y depurar programas cuánticos aún se encuentran en fase de desarrollo.</p>
+    <p>El Taller Latinoamericano en Ingeniería de Software Cuántico (TLISC), con sus tres ediciones anteriores, se ha convertido en el evento principal para la difusión de conocimiento y de nuevos resultados de la comunidad latinoamericana interesada en el desarrollo de software cuántico y en la investigación en ingeniería de software cuántico.</p>
+    <p>El IV Taller Latinoamericano en Ingeniería de Software Cuántico (TLISC 2027) se celebrará en el marco de la 53ª Conferencia Latinoamericana de Informática (CLEI). Este encuentro reúne a investigadores y profesionales para explorar los nuevos retos que la computación cuántica plantea al desarrollo de software, poniendo especial foco en los entornos híbridos donde las tecnologías clásicas y cuánticas deben convivir e integrarse.</p>
+    <p>TLISC 2027 tiene como objetivo explorar enfoques innovadores para la especificación, el diseño, la ejecución, las pruebas y la verificación de software cuántico, así como reunir a investigadores y profesionales para intercambiar lecciones prácticas sobre el desarrollo de herramientas y aplicaciones cuánticas de alto nivel, trazando de manera colaborativa la hoja de ruta de la investigación futura en esta disciplina.</p>
+    <p>Además, el taller busca mantener y estrechar las colaboraciones y el ecosistema de investigación en ingeniería de software cuántico en la comunidad iberoamericana.</p>
+  </div>
+  <div class="lang-content" data-lang="pt" hidden>
+    <h2>Descrição do workshop</h2>
+    <p class="lead">A computação quântica deixou de ser apenas um conceito teórico e tornou-se uma tecnologia com potencial prático em áreas como simulações moleculares, cibersegurança, finanças e logística. A computação quântica também tem sido utilizada para acelerar a execução de processos de aprendizado de máquina clássico e para criar novos algoritmos de aprendizado de máquina quântico.</p>
+    <p>Os avanços recentes nas capacidades do hardware têm sido acompanhados por um aumento dos recursos de software, como frameworks e bibliotecas. No entanto, as práticas de engenharia de software necessárias para desenvolver, testar e depurar programas quânticos ainda estão em fase de desenvolvimento.</p>
+    <p>O Workshop Latino-Americano de Engenharia de Software Quântico (TLISC), com suas três edições anteriores, tornou-se o principal evento para a disseminação de conhecimento e de novos resultados da comunidade latino-americana interessada no desenvolvimento de software quântico e na pesquisa em engenharia de software quântico.</p>
+    <p>O IV Workshop Latino-Americano de Engenharia de Software Quântico (TLISC 2027) será realizado no âmbito da 53ª Conferência Latino-Americana de Informática (CLEI). O encontro reúne pesquisadores e profissionais para explorar os novos desafios que a computação quântica impõe ao desenvolvimento de software, com foco especial em ambientes híbridos nos quais tecnologias clássicas e quânticas precisam coexistir e se integrar.</p>
+    <p>O TLISC 2027 tem como objetivo explorar abordagens inovadoras para especificação, projeto, execução, testes e verificação de software quântico, bem como reunir pesquisadores e profissionais para trocar lições práticas sobre o desenvolvimento de ferramentas e aplicações quânticas de alto nível, construindo de forma colaborativa um roteiro para a pesquisa futura nessa área.</p>
+    <p>Além disso, o workshop busca manter e fortalecer as colaborações e o ecossistema de pesquisa em engenharia de software quântico na comunidade ibero-americana.</p>
+  </div>
+  <div class="lang-content" data-lang="en" hidden>
+    <h2>About the workshop</h2>
+    <p class="lead">Quantum computing has evolved from a theoretical concept into a technology with practical potential in areas such as molecular simulations, cybersecurity, finance, and logistics. Quantum computing has also been used to accelerate classical machine-learning processes and to create new quantum machine-learning algorithms.</p>
+    <p>Recent advances in hardware capabilities have been accompanied by a growing number of software resources, including frameworks and libraries. Nevertheless, the software engineering practices required to develop, test, and debug quantum programs are still evolving.</p>
+    <p>The Latin American Workshop on Quantum Software Engineering (TLISC), after three previous editions, has become a leading venue for disseminating knowledge and new results from the Latin American community interested in quantum software development and quantum software engineering research.</p>
+    <p>The 4th Latin American Workshop on Quantum Software Engineering (TLISC 2027) will be held in conjunction with the 53rd Latin American Conference on Informatics (CLEI). The workshop brings together researchers and practitioners to explore the new challenges that quantum computing poses to software development, with particular emphasis on hybrid environments where classical and quantum technologies must coexist and integrate.</p>
+    <p>TLISC 2027 aims to explore innovative approaches to the specification, design, execution, testing, and verification of quantum software, while bringing together researchers and practitioners to exchange practical lessons on the development of high-level quantum tools and applications and collaboratively shape a roadmap for future research in the field.</p>
+    <p>In addition, the workshop seeks to sustain and strengthen collaborations and the quantum software engineering research ecosystem within the Ibero-American community.</p>
+  </div>
+</section>
+
+<section id="programa">
+  <div class="lang-content" data-lang="es">
+    <h2>Programa</h2>
+    <div class="callout"><strong>Programa TLISC 2027.</strong> El programa detallado del taller, incluyendo sesiones, charlas y horarios, se publicará aquí cuando esté disponible. <span class="placeholder">Por definir</span></div>
+  </div>
+  <div class="lang-content" data-lang="pt" hidden>
+    <h2>Programa</h2>
+    <div class="callout"><strong>Programa TLISC 2027.</strong> O programa detalhado do workshop, incluindo sessões, palestras e horários, será publicado aqui quando estiver disponível. <span class="placeholder">A definir</span></div>
+  </div>
+  <div class="lang-content" data-lang="en" hidden>
+    <h2>Program</h2>
+    <div class="callout"><strong>TLISC 2027 program.</strong> The detailed workshop program, including sessions, talks, and times, will be published here when available. <span class="placeholder">To be announced</span></div>
+  </div>
+</section>
+
+<section id="fechas">
+  <div class="lang-content" data-lang="es">
+    <h2>Fechas importantes</h2><div class="grid dates"><div class="card"><strong>Envío de artículos</strong><span class="placeholder">Por definir</span></div><div class="card"><strong>Notificación de aceptación</strong><span class="placeholder">Por definir</span></div><div class="card"><strong>Versión final (camera-ready)</strong><span class="placeholder">Por definir</span></div><div class="card"><strong>Realización del taller</strong>Septiembre de 2027</div></div>
+  </div>
+  <div class="lang-content" data-lang="pt" hidden>
+    <h2>Datas importantes</h2><div class="grid dates"><div class="card"><strong>Submissão de artigos</strong><span class="placeholder">A definir</span></div><div class="card"><strong>Notificação de aceitação</strong><span class="placeholder">A definir</span></div><div class="card"><strong>Versão final (camera-ready)</strong><span class="placeholder">A definir</span></div><div class="card"><strong>Realização do workshop</strong>Setembro de 2027</div></div>
+  </div>
+  <div class="lang-content" data-lang="en" hidden>
+    <h2>Important dates</h2><div class="grid dates"><div class="card"><strong>Paper submission</strong><span class="placeholder">To be defined</span></div><div class="card"><strong>Acceptance notification</strong><span class="placeholder">To be defined</span></div><div class="card"><strong>Camera-ready submission</strong><span class="placeholder">To be defined</span></div><div class="card"><strong>Workshop</strong>September 2027</div></div>
+  </div>
+</section>
+
+<section id="topicos">
+  <div class="lang-content" data-lang="es"><h2>Tópicos de interés</h2><p>Los temas de interés incluyen, pero no se limitan a:</p><ul class="topics"><li>Técnicas y prácticas de programación cuántica</li><li>Diseño de software cuántico</li><li>Algoritmos de computación cuántica</li><li>Metodologías de ingeniería de software cuántico</li><li>Servicios de software cuántico</li><li>Análisis y diseño de programas cuánticos</li><li>Pruebas y verificación de programas cuánticos</li><li>Aseguramiento de calidad del software cuántico</li><li>Evolución y mantenimiento de software cuántico</li><li>Modelado de software cuántico</li><li>Automatización de la producción de software cuántico</li><li>Ingeniería dirigida por modelos y técnicas generativas para software cuántico</li><li>Métricas para software cuántico</li><li>Marcos de trabajo y herramientas para desarrollar programas cuánticos</li><li>Software cuántico orientado a servicios</li><li>Experimentos con software cuántico</li><li>Ejecución de software cuántico</li><li>Aplicaciones industriales</li><li>Evaluaciones empíricas</li><li>Intersección entre la computación cuántica y la IA</li><li>Enseñanza de la ingeniería de software cuántico</li></ul></div>
+  <div class="lang-content" data-lang="pt" hidden><h2>Tópicos de interesse</h2><p>Os tópicos de interesse incluem, entre outros:</p><ul class="topics"><li>Técnicas e práticas de programação quântica</li><li>Projeto de software quântico</li><li>Algoritmos de computação quântica</li><li>Metodologias de engenharia de software quântico</li><li>Serviços de software quântico</li><li>Análise e projeto de programas quânticos</li><li>Testes e verificação de programas quânticos</li><li>Garantia de qualidade de software quântico</li><li>Evolução e manutenção de software quântico</li><li>Modelagem de software quântico</li><li>Automação da produção de software quântico</li><li>Engenharia dirigida por modelos e técnicas generativas para software quântico</li><li>Métricas para software quântico</li><li>Frameworks e ferramentas para desenvolvimento de programas quânticos</li><li>Software quântico orientado a serviços</li><li>Experimentos com software quântico</li><li>Execução de software quântico</li><li>Aplicações industriais</li><li>Avaliações empíricas</li><li>Interseção entre computação quântica e IA</li><li>Ensino de engenharia de software quântico</li></ul></div>
+  <div class="lang-content" data-lang="en" hidden><h2>Topics of interest</h2><p>Topics of interest include, but are not limited to:</p><ul class="topics"><li>Quantum programming techniques and practices</li><li>Quantum software design</li><li>Quantum computing algorithms</li><li>Quantum software engineering methodologies</li><li>Quantum software services</li><li>Quantum program analysis and design</li><li>Testing and verification of quantum programs</li><li>Quantum software quality assurance</li><li>Quantum software evolution and maintenance</li><li>Quantum software modeling</li><li>Automation of quantum software production</li><li>Model-driven engineering and generative techniques for quantum software</li><li>Metrics for quantum software</li><li>Frameworks and tools for developing quantum programs</li><li>Service-oriented quantum software</li><li>Experiments with quantum software</li><li>Quantum software execution</li><li>Industrial applications</li><li>Empirical evaluations</li><li>Intersection of quantum computing and AI</li><li>Quantum software engineering education</li></ul></div>
+</section>
+
+<section>
+  <div class="lang-content" data-lang="es"><h2>Tipos de trabajo</h2><div class="grid"><div class="card"><h3>Artículos completos <small>(full papers)</small></h3><p>Trabajos autocontenidos, con una longitud máxima de 10 páginas.</p></div><div class="card"><h3>Artículos en progreso <small>(short papers)</small></h3><p>Trabajos en desarrollo, con una extensión máxima de 4 páginas.</p></div></div></div>
+  <div class="lang-content" data-lang="pt" hidden><h2>Tipos de trabalho</h2><div class="grid"><div class="card"><h3>Artigos completos <small>(full papers)</small></h3><p>Trabalhos autocontidos, com extensão máxima de 10 páginas.</p></div><div class="card"><h3>Artigos em andamento <small>(short papers)</small></h3><p>Trabalhos em desenvolvimento, com extensão máxima de 4 páginas.</p></div></div></div>
+  <div class="lang-content" data-lang="en" hidden><h2>Types of submission</h2><div class="grid"><div class="card"><h3>Full papers</h3><p>Self-contained research papers, with a maximum length of 10 pages.</p></div><div class="card"><h3>Short papers</h3><p>Work in progress, with a maximum length of 4 pages.</p></div></div></div>
+</section>
+
+<section id="envio">
+  <div class="lang-content" data-lang="es"><h2>Envío de trabajos</h2><p>Los trabajos deben ser escritos en inglés, español o portugués, y serán revisados por un comité de programa internacional compuesto por miembros de la academia e industria.</p><div class="callout">Los trabajos deberán ser enviados vía <strong>EasyChair</strong>, indicando el track “IV Taller Latinoamericano en Ingeniería de Software Cuántico (TLISC 2027)”. Enlace: <span class="placeholder">por definir</span>.</div></div>
+  <div class="lang-content" data-lang="pt" hidden><h2>Submissão de trabalhos</h2><p>Os trabalhos devem ser escritos em inglês, espanhol ou português e serão avaliados por um comitê de programa internacional composto por membros da academia e da indústria.</p><div class="callout">Os trabalhos deverão ser submetidos via <strong>EasyChair</strong>, selecionando a trilha “IV Taller Latinoamericano en Ingeniería de Software Cuántico (TLISC 2027)”. Link: <span class="placeholder">a definir</span>.</div></div>
+  <div class="lang-content" data-lang="en" hidden><h2>Paper submission</h2><p>Papers must be written in English, Spanish, or Portuguese and will be reviewed by an international program committee composed of members from academia and industry.</p><div class="callout">Papers must be submitted through <strong>EasyChair</strong>, selecting the track “IV Taller Latinoamericano en Ingeniería de Software Cuántico (TLISC 2027)”. Link: <span class="placeholder">to be defined</span>.</div></div>
+</section>
+
+<section>
+  <div class="lang-content" data-lang="es"><h2>Proceso de revisión</h2><p>Todos los envíos serán evaluados bajo la modalidad <em>single-blind review</em> por miembros del Comité de Programa de TLISC 2027. Los revisores se regirán por el Código de conducta de revisores de CLEI. El TLISC 2027 cuenta con un comité de programa internacional de excelencia.</p></div>
+  <div class="lang-content" data-lang="pt" hidden><h2>Processo de revisão</h2><p>Todas as submissões serão avaliadas no formato <em>single-blind review</em> por membros do Comitê de Programa do TLISC 2027. Os revisores seguirão o Código de Conduta para Revisores da CLEI. O TLISC 2027 conta com um comitê de programa internacional de excelência.</p></div>
+  <div class="lang-content" data-lang="en" hidden><h2>Review process</h2><p>All submissions will be evaluated using a <em>single-blind review</em> process by members of the TLISC 2027 Program Committee. Reviewers will follow the CLEI Reviewer Code of Conduct. TLISC 2027 will have an international program committee of excellence.</p></div>
+</section>
+
+<section>
+  <div class="lang-content" data-lang="es"><h2>Publicación</h2><p>Los envíos aceptados como trabajos completos serán publicados por IEEE en las Actas de CLEI 2027 y aparecerán en la <a href="https://ieeexplore.ieee.org/">IEEE Xplore Digital Library</a>. Estas actas están indexadas en Scopus.</p><p>Los envíos aceptados como trabajos cortos o en curso serán publicados en la revista <a href="https://revistas.um.edu.uy/index.php/ingenieria/index">Memoria Investigaciones en Ingeniería</a>.</p></div>
+  <div class="lang-content" data-lang="pt" hidden><h2>Publicação</h2><p>Os trabalhos completos aceitos serão publicados pelo IEEE nos Anais da CLEI 2027 e disponibilizados na <a href="https://ieeexplore.ieee.org/">IEEE Xplore Digital Library</a>. Esses anais são indexados na Scopus.</p><p>Os trabalhos curtos ou em andamento aceitos serão publicados na revista <a href="https://revistas.um.edu.uy/index.php/ingenieria/index">Memoria Investigaciones en Ingeniería</a>.</p></div>
+  <div class="lang-content" data-lang="en" hidden><h2>Publication</h2><p>Accepted full papers will be published by IEEE in the CLEI 2027 Proceedings and will appear in the <a href="https://ieeexplore.ieee.org/">IEEE Xplore Digital Library</a>. These proceedings are indexed by Scopus.</p><p>Accepted short papers or work-in-progress papers will be published in the journal <a href="https://revistas.um.edu.uy/index.php/ingenieria/index">Memoria Investigaciones en Ingeniería</a>.</p></div>
+</section>
+<section id="informacion">
+  <div class="lang-content" data-lang="es">
+    <h2>Información y enlaces</h2>
+    <div class="grid">
+      <div class="card"><h3>Contacto</h3><p>Correo electrónico oficial del TLISC 2027: <span class="placeholder">por definir</span></p></div>
+      <div class="card"><h3>CLEI 2027</h3><p>Sitio web oficial de CLEI 2027: <span class="placeholder">enlace por definir</span></p></div>
+      <div class="card"><h3>Ediciones anteriores</h3><p><a href="https://www.ripaisc.net/tlisc-2026/" target="_blank" rel="noopener">TLISC 2026 · Ciudad de México, México</a><br><a href="https://www.ripaisc.net/tlisc-2025-2/" target="_blank" rel="noopener">TLISC 2025 · Valparaíso, Chile</a><br><a href="https://www.ripaisc.net/tlisc-2024/" target="_blank" rel="noopener">TLISC 2024 · Bahía Blanca, Argentina</a></p></div>
+    </div>
+  </div>
+  <div class="lang-content" data-lang="pt" hidden>
+    <h2>Informações e links</h2>
+    <div class="grid">
+      <div class="card"><h3>Contato</h3><p>E-mail oficial do TLISC 2027: <span class="placeholder">a definir</span></p></div>
+      <div class="card"><h3>CLEI 2027</h3><p>Site oficial da CLEI 2027: <span class="placeholder">link a definir</span></p></div>
+      <div class="card"><h3>Edições anteriores</h3><p><a href="https://www.ripaisc.net/tlisc-2026/" target="_blank" rel="noopener">TLISC 2026 · Cidade do México, México</a><br><a href="https://www.ripaisc.net/tlisc-2025-2/" target="_blank" rel="noopener">TLISC 2025 · Valparaíso, Chile</a><br><a href="https://www.ripaisc.net/tlisc-2024/" target="_blank" rel="noopener">TLISC 2024 · Bahía Blanca, Argentina</a></p></div>
+    </div>
+  </div>
+  <div class="lang-content" data-lang="en" hidden>
+    <h2>Information and links</h2>
+    <div class="grid">
+      <div class="card"><h3>Contact</h3><p>Official TLISC 2027 email address: <span class="placeholder">to be announced</span></p></div>
+      <div class="card"><h3>CLEI 2027</h3><p>Official CLEI 2027 website: <span class="placeholder">link to be announced</span></p></div>
+      <div class="card"><h3>Previous editions</h3><p><a href="https://www.ripaisc.net/tlisc-2026/" target="_blank" rel="noopener">TLISC 2026 · Mexico City, Mexico</a><br><a href="https://www.ripaisc.net/tlisc-2025-2/" target="_blank" rel="noopener">TLISC 2025 · Valparaíso, Chile</a><br><a href="https://www.ripaisc.net/tlisc-2024/" target="_blank" rel="noopener">TLISC 2024 · Bahía Blanca, Argentina</a></p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <span class="lang-content" data-lang="es">TLISC 2027 · 4° Taller Latinoamericano en Ingeniería de Software Cuántico</span>
+  <span class="lang-content" data-lang="pt" hidden>TLISC 2027 · 4º Workshop Latino-Americano de Engenharia de Software Quântico</span>
+  <span class="lang-content" data-lang="en" hidden>TLISC 2027 · 4th Latin American Workshop on Quantum Software Engineering</span>
+</footer>
+
+<script>
+(function(){
+  const supported=['es','pt','en'];
+  const buttons=[...document.querySelectorAll('[data-set-lang]')];
+  function setLanguage(lang, updateHash){
+    if(!supported.includes(lang)) lang='es';
+    document.documentElement.lang=lang;
+    document.querySelectorAll('.lang-content').forEach(el=>{el.hidden=el.dataset.lang!==lang});
+    supported.forEach(code=>{const nav=document.getElementById('nav-'+code); if(nav) nav.hidden=code!==lang});
+    buttons.forEach(btn=>{const active=btn.dataset.setLang===lang;btn.classList.toggle('active',active);btn.setAttribute('aria-pressed',active?'true':'false')});
+    try{localStorage.setItem('tlisc-language',lang)}catch(e){}
+    if(updateHash){const url=new URL(window.location.href);url.searchParams.set('lang',lang);history.replaceState(null,'',url)}
+  }
+  const params=new URLSearchParams(window.location.search);
+  let initial=params.get('lang');
+  if(!supported.includes(initial)){try{initial=localStorage.getItem('tlisc-language')}catch(e){}}
+  if(!supported.includes(initial)) initial='es';
+  buttons.forEach(btn=>btn.addEventListener('click',()=>setLanguage(btn.dataset.setLang,true)));
+  setLanguage(initial,false);
+})();
+</script>
+</body>
+</html>
